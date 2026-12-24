@@ -8,7 +8,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/emergency")
-@CrossOrigin(origins = "http://localhost:5173")
 public class EmergencyController {
 
     private final EmergencyRepository emergencyRepository;
